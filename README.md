@@ -25,20 +25,29 @@ It uses two recommendation approaches:
 
 ## Dataset
 
-The research uses a hotel recommendation dataset
-containing user, hotel, and review information.
+The dataset used in this research is the TripAdvisor Hotel Reviews dataset obtained from Kaggle.
 
-The dataset was processed and prepared for
-Collaborative Filtering and Content-Based Filtering.
+The dataset contains hotel review information used to develop the recommendation system.
+
+The following attributes are utilized:
+
+- **Collaborative Filtering (CF):** `author` and `ratings`.
+- **Content-Based Filtering (CBF):** `hotel_class`, `region`, and `locality`.
+
+A popularity-based recommendation approach is also implemented to handle the user cold-start problem.
 
 ## Evaluation Results
 
-The hybrid recommendation model achieved the following results using K=5:
+The recommendation system was evaluated using Leave-One-Out Cross Validation (LOOCV).
 
-| Evaluation Metric | Result |
-|---|---:|
-| MAE | 0.746971 |
-| RMSE | 0.987865  |
+The Hybrid Recommendation method achieved the following results:
+
+| Evaluation Metric | K | Result |
+|---|---:|---:|
+| MAE | 5 | 0.746971 |
+| RMSE | 10 | 0.987865 |
+
+The Hybrid Recommendation method outperformed the individual Collaborative Filtering and Content-Based Filtering approaches based on the evaluation results.
 
 ## Main Application
 
