@@ -38,7 +38,7 @@ The hybrid recommendation model achieved the following results using K=5:
 | Evaluation Metric | Result |
 |---|---:|
 | MAE | 0.746971 |
-| RMSE | 1.012032 |
+| RMSE | 0.987865  |
 
 ## Main Application
 
