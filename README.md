@@ -25,11 +25,11 @@ It uses two recommendation approaches:
 
 ## Dataset
 
-The research dataset consists of:
+The research uses a hotel recommendation dataset
+containing user, hotel, and review information.
 
-- 25,174 users
-- 1,647 hotels
-- 25,679 ratings
+The dataset was processed and prepared for
+Collaborative Filtering and Content-Based Filtering.
 
 ## Evaluation Results
 
